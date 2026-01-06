@@ -1,0 +1,179 @@
+.contactPage {
+  display: flex;
+  justify-content: center;
+  padding: 70px 0;
+}
+
+.contactPage .contactContainer {
+  width: min(900px, 92%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contactPage .contactContainer .contactTitle {
+  margin: 0 0 20px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #2B3F6D;
+  font-family: Geist;
+}
+
+.contactPage .contactContainer .contactForm {
+  width: min(520px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.contactPage .contactContainer .contactForm .formField {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contactPage .contactContainer .contactForm .formField .formLabel {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #2B3F6D;
+  font-family: Geist;
+}
+
+.contactPage .contactContainer .contactForm .formField .formInput {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid #D9D9D9;
+  font-size: 15px;
+  color: #2B3F6D80;
+  font-family: Geist;
+}
+
+.contactPage .contactContainer .contactForm .formField .formTextarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 5px;
+  border: 1px solid #D9D9D9;
+  font-size: 15px;
+  color: #2B3F6D80;
+  font-weight: 500;
+  font-family: Geist;
+  resize: none;
+}
+
+.contactPage .contactContainer .contactForm .formField .formInput::placeholder,
+.contactPage .contactContainer .contactForm .formField .formTextarea::placeholder {
+  color: #9AA9BE;
+}
+
+.contactPage .contactContainer .contactForm .formField .formInput:focus,
+.contactPage .contactContainer .contactForm .formField .formTextarea:focus {
+  outline: none;
+  border-color: #bcd7ff;
+  box-shadow: 0 0 0 3px rgba(188, 215, 255, 0.35);
+}
+
+.contactPage .contactContainer .contactForm .sendButton {
+  width: 100%;
+  height: 44px;
+  border-radius: 5px;
+  border: none;
+  background: #2B3F6D;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: Geist;
+  margin-top: 6px;
+}
+
+.contactPage .contactContainer .sectionTitle {
+  margin: 18px 0 12px;
+  color: #2B3F6D;
+font-weight: 600;
+font-size: 24px;
+
+}
+
+.contactPage .contactContainer .mapCard {
+  width: min(520px, 100%);
+  overflow: hidden;
+}
+
+.contactPage .contactContainer .mapCard .mapImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.contactPage .contactContainer .addressCard {
+  width: min(520px, 100%);
+  background: #D2E8F740;
+  border-radius: 2px;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.contactPage .contactContainer .addressCard .addressTitle {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #2B3F6D;
+  font-family: Geist;
+}
+
+.contactPage .contactContainer .addressCard .addressText {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2B3F6D73;
+  font-family: Geist;
+  text-align: center;
+}
+
+.contactPage .contactContainer .socialRow {
+  display: flex;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.contactPage .contactContainer .socialRow .socialCircle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #B5D8FB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.contactPage .contactContainer .socialRow .socialCircle i {
+  color: #2B3F6D;
+  font-size: 14px;
+}
+
+.contactPage .contactContainer .socialRow .socialCircle:hover {
+  background: #B9DCFF;
+}
+
+@media (max-width: 600px) {
+  .contactPage {
+    padding: 45px 0;
+  }
+
+  .contactPage .contactContainer .contactTitle {
+    font-size: 18px;
+  }
+
+  .contactPage .contactContainer .mapCard .mapImage {
+    height: 200px;
+  }
+}

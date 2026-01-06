@@ -1,0 +1,247 @@
+.loginPage {
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+  font-family: Geist;
+}
+
+.loginPage .loginContainer {
+  width: min(900px, 92%);
+  display: flex;
+  justify-content: center;
+}
+
+.loginPage .loginContainer .loginBox {
+  width: min(480px, 100%);
+  text-align: center;
+}
+
+.loginPage .loginContainer .loginBox .loginTitle {
+  margin: 0 0 10px;
+  font-size: 27px;
+  font-weight: 600;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginSubtitle {
+  margin-bottom: 28px;
+  font-size: 15px;
+  color: #2B3F6D;
+  font-weight: 200;
+}
+
+.loginPage .loginContainer .loginBox .loginForm {
+  text-align: left;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .formField {
+  margin-bottom: 18px;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .formLabel {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .inputWrapper {
+  position: relative;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .formInput {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1px solid #D9D9D9;
+  font-size: 12.5px;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .formInput::placeholder {
+  color: #a3b1c6;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .formInput:focus {
+  outline: none;
+  border-color: #bcd7ff;
+  box-shadow: 0 0 0 3px rgba(188, 215, 255, 0.35);
+}
+
+.loginPage .loginContainer .loginBox .loginForm .formRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .rememberMe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 200;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .rememberCheckbox {
+  width: 14px;
+  height: 14px;
+  accent-color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .forgotPassword {
+  font-size: 12px;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .forgotPassword:hover {
+  color: #2B3F6D;
+  text-decoration: underline;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .loginButton {
+  width: 100%;
+  height: 44px;
+  border-radius: 5px;
+  border: none;
+  background: #2B3F6D;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .loginButton:hover {
+  background: #243a73;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+  font-size: 12.5px;
+  font-weight: 200;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .divider::before,
+.loginPage .loginContainer .loginBox .loginForm .divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e6eefc;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .socialButtons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .socialButton {
+  width: 50%;
+  height: 42px;
+  border-radius: 6px;
+  border: 1px solid #D9D9D9;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .socialButton:hover {
+  background: #f6f9ff;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .googleIcon {
+  color: #FF0B0B;
+  font-size: 13px;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .facebookIcon {
+  color: #0B13FF;
+  font-size: 13px;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .bottomText {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 12px;
+  color: #2B3F6D;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .signupLink {
+  color: #2B3F6D;
+  font-weight: bolder;
+}
+
+.loginPage .loginContainer .loginBox .loginForm .signupLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+  .loginPage {
+    padding: 60px 0;
+  }
+
+  .loginPage .loginContainer {
+    width: min(720px, 92%);
+  }
+
+  .loginPage .loginContainer .loginBox {
+    width: min(520px, 100%);
+  }
+}
+
+@media (max-width: 600px) {
+  .loginPage {
+    padding: 45px 0;
+  }
+
+  .loginPage .loginContainer {
+    width: 92%;
+  }
+
+  .loginPage .loginContainer .loginBox .loginTitle {
+    font-size: 22px;
+  }
+
+  .loginPage .loginContainer .loginBox .loginSubtitle {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .loginPage .loginContainer .loginBox .loginForm .formRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .loginPage .loginContainer .loginBox .loginForm .socialButtons {
+    flex-direction: column;
+  }
+
+  .loginPage .loginContainer .loginBox .loginForm .socialButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .loginPage .loginContainer .loginBox .loginForm .loginButton {
+    height: 42px;
+    font-size: 13px;
+  }
+
+  .loginPage .loginContainer .loginBox .loginForm .formInput {
+    height: 40px;
+    font-size: 12px;
+  }
+}

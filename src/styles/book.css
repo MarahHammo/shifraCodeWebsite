@@ -1,0 +1,315 @@
+.bookPage {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.bookPage .bookContainer {
+  width: min(1100px, 92%);
+}
+
+.bookPage .bookContainer .bookTitle {
+  margin-bottom: 22px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout {
+  display: flex;
+  gap: 34px;
+  align-items: flex-start;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection {
+  background: #d2e8f740;
+  border-radius: 6px;
+  padding: 22px 22px;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .sectionTitle {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .formField {
+  margin-bottom: 12px;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .formLabel {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .formInput {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  font-size: 12.5px;
+  color: #2b3f6d;
+  background: #ffffff;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .formInput::placeholder {
+  color: #a3b1c6;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .formInput:focus {
+  outline: none;
+  border-color: #bcd7ff;
+  box-shadow: 0 0 0 3px rgba(188, 215, 255, 0.35);
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .payRow {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .payRow .payLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .payRow .payRadio {
+  width: 14px;
+  height: 14px;
+  accent-color: #2b3f6d;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .payRow .payIcon {
+  width: 18px;
+  display: flex;
+  justify-content: center;
+  color: #2b3f6d;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .payRow .payIcon.paypal {
+  color: #2b3f6d;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .payRow .payText {
+  font-size: 13px;
+  color: #2b3f6d;
+  font-family: Geist;
+  font-weight: 500;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .prefRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .prefRow .prefInfo .prefTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .prefRow .prefInfo .prefText {
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #2b3f6d73;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .switch {
+  position: relative;
+  width: 44px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .switch .slider {
+  position: absolute;
+  inset: 0;
+  background: #d1d5db;
+  border-radius: 999px;
+  transition: 0.2s ease;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .switch .slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 2px;
+  top: 2px;
+  background: #ffffff;
+  border-radius: 50%;
+  transition: 0.2s ease;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .switch input:checked + .slider {
+  background: #2b3f6d;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .confirmBtn {
+  width: 100%;
+  height: 44px;
+  border-radius: 6px;
+  border: none;
+  background: #2b3f6d;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: Geist;
+  cursor: pointer;
+}
+
+.bookPage .bookContainer .bookLayout .bookLeft .bookSection .confirmBtn:hover {
+  background: #243a73;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight {
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard {
+  background: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseImg {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseBody {
+  padding: 14px 14px 16px;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseBody .courseTitleCard {
+  margin: 0 0 8px;
+  color: #2b3f6d;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseBody .courseDesc {
+  margin: 0 0 12px;
+  color: #2b3f6d73;
+  font-size: 12.5px;
+  line-height: 18px;
+  font-weight: 400;
+  font-family: Geist;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseBody .courseMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseBody .courseMeta .courseAuthor {
+  font-size: 12px;
+  color: #2b3f6d73;
+  font-family: Geist;
+  font-weight: 500;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .courseCard .courseBody .courseMeta .courseWeeks {
+  font-size: 12px;
+  color: #2b3f6d73;
+  font-family: Geist;
+  font-weight: 500;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding-left: 4px;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .totalRow .totalLabel {
+  font-size: 14px;
+  color: #2b3f6d73;
+  font-family: Geist;
+  font-weight: 600;
+}
+
+.bookPage .bookContainer .bookLayout .bookRight .totalRow .totalValue {
+  font-size: 18px;
+  color: #2b3f6d;
+  font-family: Geist;
+  font-weight: 700;
+}
+
+@media (max-width: 980px) {
+  .bookPage .bookContainer .bookLayout {
+    flex-direction: column;
+  }
+
+  .bookPage .bookContainer .bookLayout .bookRight {
+    width: 100%;
+  }
+
+  .bookPage .bookContainer .bookLayout .bookRight .totalRow {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 520px) {
+  .bookPage {
+    padding: 40px 0;
+  }
+
+  .bookPage .bookContainer .bookTitle {
+    font-size: 22px;
+  }
+
+  .bookPage .bookContainer .bookLayout .bookLeft .bookSection {
+    padding: 18px;
+  }
+
+  .bookPage .bookContainer .bookLayout .bookLeft .bookSection .confirmBtn {
+    height: 42px;
+    font-size: 13px;
+  }
+}

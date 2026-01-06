@@ -1,0 +1,400 @@
+.detailsPage {
+  display: flex;
+  justify-content: center;
+  padding: 55px 0;
+}
+
+.detailsPage .detailsContainer {
+  width: min(1050px, 92%);
+}
+
+.detailsPage .detailsContainer .pageTitle {
+  margin: 0 0 16px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.detailsPage .detailsContainer .topRow {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard {
+  flex: 1;
+  min-width: 0;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .coverWrap {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .coverWrap .coverImg {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .courseTitle {
+  margin: 18px 0 6px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .courseMiniMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  color: #2b3f6d73;
+  font-family: Geist;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .price {
+  margin: 6px 0 14px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .sectionTitle {
+  margin: 18px 0 10px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .courseDesc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: #2b3f6d73;
+  font-family: Geist;
+  max-width: 720px;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .suggestedList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.detailsPage .detailsContainer .topRow .mainCard .suggestedList .suggestCard {
+  flex: 0 0 calc((100% - 16px) / 2);
+  background: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestImgWrap {
+  width: 100%;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestImgWrap
+  .suggestImg {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody {
+  padding: 12px 12px 14px;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody
+  .suggestTitle {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody
+  .suggestDesc {
+  margin: 0 0 10px;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  color: #2b3f6d73;
+  font-family: Geist;
+  min-height: 32px;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody
+  .suggestActions {
+  display: flex;
+  gap: 10px;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody
+  .suggestActions
+  .suggestBtn {
+  flex: 1;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-family: Geist;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody
+  .suggestActions
+  .detailsBtn {
+  background: #e5e7eb;
+  color: #2b3f6d;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .mainCard
+  .suggestedList
+  .suggestCard
+  .suggestBody
+  .suggestActions
+  .bookBtn {
+  background: #2b3f6d;
+  color: #ffffff;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol {
+  width: 290px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard {
+  background: #d2e8f740;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .registerCard {
+  background: #6c8095;
+  border-radius: 8px;
+  padding: 16px;
+  color: #ffffff;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .sideTitle {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 900;
+  font-family: Geist;
+  color: #2b3f6d;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .registerCard .sideTitle {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard .scheduleBlock {
+  margin-bottom: 12px;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .sideCol
+  .scheduleCard
+  .scheduleBlock
+  .sideLabel {
+  font-size: 11px;
+  font-weight: 700;
+  font-family: Geist;
+  color: #2b3f6d;
+  margin-bottom: 4px;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard .scheduleBlock .sideValue {
+  font-size: 11px;
+  font-weight: 500;
+  font-family: Geist;
+  color: #2b3f6d73;
+  line-height: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard .sideBtn {
+  width: 100%;
+  height: 32px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-family: Geist;
+  font-size: 12px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding-left: 12px;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard .lightBtn {
+  background: #bcd7ff;
+  color: #2b3f6d;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard .reminderBox {
+  margin-top: 12px;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 10px 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .scheduleCard .reminderBox i {
+  color: #2b3f6d;
+  font-size: 13px;
+}
+
+.detailsPage
+  .detailsContainer
+  .topRow
+  .sideCol
+  .scheduleCard
+  .reminderBox
+  .reminderText {
+  font-family: Geist;
+  font-size: 11px;
+  font-weight: 600;
+  color: #2b3f6d73;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .registerCard .regPrice {
+  font-family: Geist;
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.detailsPage .detailsContainer .topRow .sideCol .registerCard .regBtn {
+  width: 100%;
+  height: 34px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #2b3f6d;
+  font-family: Geist;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+@media (max-width: 980px) {
+  .detailsPage .detailsContainer .topRow {
+    flex-direction: column;
+  }
+
+  .detailsPage .detailsContainer .topRow .sideCol {
+    width: 100%;
+    flex-direction: row;
+  }
+
+  .detailsPage .detailsContainer .topRow .sideCol .scheduleCard,
+  .detailsPage .detailsContainer .topRow .sideCol .registerCard {
+    flex: 1;
+  }
+}
+
+@media (max-width: 620px) {
+  .detailsPage {
+    padding: 40px 0;
+  }
+
+  .detailsPage .detailsContainer .pageTitle {
+    font-size: 22px;
+  }
+
+  .detailsPage .detailsContainer .topRow .sideCol {
+    flex-direction: column;
+  }
+
+  .detailsPage .detailsContainer .topRow .mainCard .suggestedList .suggestCard {
+    flex: 0 0 100%;
+  }
+
+  .detailsPage .detailsContainer .topRow .mainCard .coverWrap .coverImg {
+    height: 180px;
+  }
+}

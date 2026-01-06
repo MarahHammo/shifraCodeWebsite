@@ -1,0 +1,254 @@
+.coursesPage {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.coursesPage .coursesContainer {
+  width: min(1100px, 92%);
+}
+
+.coursesPage .coursesContainer .coursesHeader .coursesTitle {
+  margin: 0 0 6px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesHeader .coursesSubtitle {
+  margin: 0 0 18px;
+  font-size: 13px;
+  font-weight: 400;
+  color: #2b3f6d73;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesFilters {
+  background: #d2e8f740;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.coursesPage .coursesContainer .coursesFilters .filterItem {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.coursesPage .coursesContainer .coursesFilters .filterItem .filterLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesFilters .filterItem .filterSelect {
+  height: 38px;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  background: #ffffff;
+  padding: 0 10px;
+  font-size: 12px;
+  color: #2b3f6d;
+  font-family: Geist;
+  outline: none;
+}
+
+.coursesPage .coursesContainer .coursesFilters .filterItem .filterSelect:focus {
+  border-color: #bcd7ff;
+  box-shadow: 0 0 0 3px rgba(188, 215, 255, 0.35);
+}
+
+.coursesPage .coursesContainer .coursesList {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard {
+  width: calc((100% - 36px) / 3);
+  background: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardTop {
+  position: relative;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardTop .cardImg {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardTop .ratingBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 5px 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardTop .ratingBadge i {
+  color: #f5b301;
+  font-size: 12px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardTop .ratingBadge .ratingText {
+  color: #2b3f6d;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody {
+  padding: 14px 14px 16px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTitle {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardDesc {
+  margin: 0 0 12px;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 400;
+  color: #2b3f6d73;
+  font-family: Geist;
+  min-height: 36px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardMeta .metaLeft {
+  font-size: 11px;
+  font-weight: 500;
+  color: #2b3f6d73;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardMeta .metaRight {
+  font-size: 11px;
+  font-weight: 500;
+  color: #2b3f6d73;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTags .tag {
+  font-size: 11px;
+  font-weight: 600;
+  font-family: Geist;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTags .tagBeginner {
+  background: #e5e7eb;
+  color: #2b3f6d;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTags .tagAdvanced {
+  background: #e5e7eb;
+  color: #2b3f6d;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTags .tagOnline {
+  background: #d7f8d7;
+  color: #2f7a2f;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardTags .tagInPerson {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardActions {
+  display: flex;
+  gap: 10px;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardActions .btn {
+  flex: 1;
+  height: 34px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: Geist;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardActions .detailsBtn {
+  background: #e5e7eb;
+  color: #2b3f6d;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardActions .bookBtn {
+  background: #2b3f6d;
+  color: #ffffff;
+}
+
+.coursesPage .coursesContainer .coursesList .courseCard .cardBody .cardActions .bookBtn:hover {
+  background: #243a73;
+}
+
+@media (max-width: 980px) {
+  .coursesPage .coursesContainer .coursesList .courseCard {
+    width: calc((100% - 18px) / 2);
+  }
+}
+
+@media (max-width: 620px) {
+  .coursesPage {
+    padding: 40px 0;
+  }
+
+  .coursesPage .coursesContainer .coursesHeader .coursesTitle {
+    font-size: 22px;
+  }
+
+  .coursesPage .coursesContainer .coursesFilters .filterItem {
+    min-width: 100%;
+  }
+
+  .coursesPage .coursesContainer .coursesList .courseCard {
+    width: 100%;
+  }
+}

@@ -1,0 +1,538 @@
+.myPathPage {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.myPathPage .myPathContainer {
+  width: min(980px, 92%);
+}
+
+.myPathPage .myPathContainer .myPathTitle {
+  margin-bottom: 18px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.myPathPage .myPathContainer .assistantCard {
+  display: flex;
+  gap: 14px;
+  background: #d2e8f740;
+  border-radius: 5px;
+  padding: 30px;
+}
+
+.myPathPage .myPathContainer .assistantCard .assistantIcon {
+  width: 47px;
+  height: 47px;
+  background: linear-gradient(180deg, #b5d8fb 0%, #6c8095 100%);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.myPathPage .myPathContainer .assistantCard .assistantIcon img {
+  width: 26px;
+}
+
+.myPathPage .myPathContainer .assistantCard .assistantInfo .assistantTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.myPathPage .myPathContainer .assistantCard .assistantInfo .assistantText {
+  font-size: 16px;
+  color: #2b3f6d73;
+  font-family: Geist;
+}
+
+.myPathPage .myPathContainer .progressCard {
+  margin-top: 30px;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+  padding: 16px;
+}
+
+.myPathPage .myPathContainer .progressCard .summaryRow {
+  display: flex;
+  gap: 14px;
+}
+
+.myPathPage .myPathContainer .progressCard .summaryRow .summaryBox {
+  flex: 1;
+  background: #d2e8f740;
+  text-align: center;
+  padding: 16px;
+  border-radius: 5px;
+}
+
+.myPathPage .myPathContainer .progressCard .summaryValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.myPathPage .myPathContainer .progressCard .summaryLabel {
+  font-size: 13px;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+.myPathPage .myPathContainer .progressHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.myPathPage .myPathContainer .progressHeader .progressTitle {
+  font-family: Geist;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  color: #2b3f6d;
+}
+
+.myPathPage .myPathContainer .progressHeader .progressPercent {
+  font-family: Geist;
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.myPathPage .myPathContainer .progressTrack {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.myPathPage .myPathContainer .progressTrack .progressFill {
+  height: 100%;
+  background: #2b3f6d;
+  border-radius: 5px;
+}
+
+.myPathPage .myPathContainer .milestoneBox {
+  margin-top: 12px;
+  background: #d2e8f740;
+  border-radius: 5px;
+  padding: 18px;
+  display: flex;
+  gap: 6px;
+}
+
+.myPathPage .myPathContainer .milestoneBox .milestoneLabel {
+  font-family: Geist;
+  font-weight: 700;
+  font-size: 14px;
+  color: #2b3f6d;
+}
+
+.myPathPage .myPathContainer .milestoneBox .milestoneText {
+  font-family: Geist;
+  font-weight: 300;
+  font-size: 14px;
+  color: #2b3f6d;
+}
+
+.myPathPage .myPathContainer .coursesList {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px 22px;
+  background: #ffffff;
+  border: 1px solid #ededed;
+  border-radius: 5px;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .statusIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #D9D9D9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .statusIcon.done {
+  background: #2b3f6d;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .statusIcon.active,
+.myPathPage .myPathContainer .coursesList .courseRow .statusIcon.pending {
+  background: #eceff4;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .statusIcon .innerCircle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .statusIcon
+  .innerCircle.active {
+  border: 2px solid #2b3f6d;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .statusIcon
+  .innerCircle.pending {
+  border: 2px solid #c8d2e1;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .statusIcon
+  .innerCircle
+  i {
+  font-size: 11px;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .statusIcon
+  .innerCircle.active
+  i {
+  color: #2b3f6d;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .statusIcon
+  .innerCircle.pending
+  i {
+  color: #9aa9be;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .courseInfo {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .courseInfo .courseName {
+  color: #2b3f6d;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: Geist;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .courseInfo .courseMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .courseInfo
+  .courseMeta
+  .metaText {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: Geist;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .courseInfo
+  .courseMeta
+  .metaDot {
+  color: #E5E7EB;
+  font-size: 11px;
+}
+
+.myPathPage
+  .myPathContainer
+  .coursesList
+  .courseRow
+  .courseInfo
+  .courseMeta
+  .metaTag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #E5E7EB;
+  color: #2B3F6D73;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: Geist;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .courseBtn {
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 4px;
+  border: none;
+  background: #E5E7EB;
+  color: #2B3F6D73;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: Geist;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.myPathPage .myPathContainer .coursesList .courseRow .courseBtn.active {
+  background: #2b3f6d;
+  color: #ffffff;
+}
+
+.myPathPage .myPathContainer .suggestionCard {
+  margin-top: 26px;
+  background: #D2E8F740;
+  border: 1px solid #B5D8FB;
+  border-radius: 5px;
+  padding: 22px 24px;
+}
+
+.myPathPage .myPathContainer .suggestionCard{
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.myPathPage .myPathContainer .suggestionCard .suggestionIcon {
+  width: 47px;
+  height: 47px;
+  background: linear-gradient(180deg, #B5D8FB 0%, #6C8095 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.myPathPage
+  .myPathContainer
+  .suggestionCard
+  .suggestionIcon
+  img {
+  width: 27px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.myPathPage
+  .myPathContainer
+  .suggestionCard
+  .suggestionInfo
+  .suggestionTitle {
+  margin: 2px 0 15px;
+  color: #2b3f6d;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Geist;
+}
+
+.myPathPage
+  .myPathContainer
+  .suggestionCard
+  .suggestionInfo
+  .suggestionText {
+  margin-bottom: 15px;
+  color: #2B3F6D73;
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 400;
+  font-family: Geist;
+  max-width: 760px;
+}
+
+.myPathPage .myPathContainer .suggestionCard
+  .suggestionInfo .suggestionBtn {
+  margin-top: 14px;
+  height: 32px;
+  padding: 0 16px;
+  border-radius: 5px;
+  border: none;
+  background: #2b3f6d;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: Geist;
+  cursor: pointer;
+}
+
+.myPathPage .myPathContainer .suggestionCard .suggestionBtn:hover {
+  background: #243a73;
+}
+@media (max-width: 992px) {
+  .myPathPage {
+    padding: 50px 0;
+  }
+
+  .myPathPage .myPathContainer .myPathTitle {
+    font-size: 26px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard {
+    padding: 22px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard .assistantInfo .assistantTitle {
+    font-size: 18px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard .assistantInfo .assistantText {
+    font-size: 14px;
+  }
+
+  .myPathPage .myPathContainer .progressCard .summaryRow {
+    flex-direction: column;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow .courseInfo {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .myPathPage .myPathContainer .suggestionCard {
+    padding: 18px;
+  }
+
+  .myPathPage .myPathContainer .suggestionCard .suggestionInfo .suggestionTitle {
+    font-size: 18px;
+  }
+
+  .myPathPage .myPathContainer .suggestionCard .suggestionInfo .suggestionText {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .myPathPage {
+    padding: 40px 0;
+  }
+
+  .myPathPage .myPathContainer .myPathTitle {
+    font-size: 22px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard .assistantIcon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .myPathPage .myPathContainer .progressCard {
+    padding: 14px;
+  }
+
+  .myPathPage .myPathContainer .progressHeader .progressTitle,
+  .myPathPage .myPathContainer .progressHeader .progressPercent {
+    font-size: 12px;
+  }
+
+  .myPathPage .myPathContainer .milestoneBox {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow {
+    flex-wrap: wrap;
+    padding: 14px;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow .courseInfo {
+    flex: 1 1 100%;
+    gap: 10px;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow .courseBtn {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  .myPathPage .myPathContainer .suggestionCard {
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .myPathPage .myPathContainer .suggestionCard .suggestionBtn {
+    width: 100%;
+    height: 44px;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+}
+
+@media (max-width: 380px) {
+  .myPathPage .myPathContainer .myPathTitle {
+    font-size: 20px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard .assistantInfo .assistantTitle {
+    font-size: 16px;
+  }
+
+  .myPathPage .myPathContainer .assistantCard .assistantInfo .assistantText {
+    font-size: 13px;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow .courseInfo .courseName {
+    font-size: 14px;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow .courseInfo .courseMeta .metaText {
+    font-size: 13px;
+  }
+
+  .myPathPage .myPathContainer .coursesList .courseRow .courseInfo .courseMeta .metaTag {
+    font-size: 11px;
+  }
+}

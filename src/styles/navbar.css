@@ -1,0 +1,218 @@
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.navHeader {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid rgba(243, 244, 246);
+}
+
+.navHeader .nav {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.navHeader .nav .navLogo {
+  font-weight: 400;
+  font-size: 28px;
+  color: #2b3f6d;
+  font-family: Pacifico;
+}
+
+.navHeader .nav .navLinks {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.navHeader .nav .navLinks a {
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+  color: #2b3f6d;
+  font-family: Geist;
+}
+
+
+.navHeader .nav .navActions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navHeader .nav .navActions .navLogin {
+  color: #2b3f6d;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: Geist;
+}
+
+.navHeader .nav .navActions .navBtn {
+  background: #2b3f6d;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: Geist;
+}
+
+.navHeader .nav .navActions .navMenuIcon {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+
+.navHeader .nav .navActions .navMenuIcon i {
+  font-size: 20px;
+  color: #2b3f6d;
+}
+
+.navHeader .navOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.navHeader .navOverlay.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.navHeader .mobileMenu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 280px;
+  height: 100vh;
+  background: #ffffff;
+  padding: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.navHeader .mobileMenu.show {
+  right: 0;
+}
+
+.navHeader .mobileMenu .mobileMenuTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navHeader .mobileMenu .mobileMenuTop .mobileMenuLogo {
+  font-weight: 400;
+  font-size: 24px;
+  color: #2b3f6d;
+  font-family: Pacifico;
+}
+
+.navHeader .mobileMenu .mobileMenuTop .closeMenu {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navHeader .mobileMenu .mobileMenuTop .closeMenu i {
+  font-size: 22px;
+  color: #2b3f6d;
+}
+
+.navHeader .mobileMenu .mobileMenuLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 6px;
+}
+
+.navHeader .mobileMenu .mobileMenuLinks a {
+  font-weight: 500;
+  font-size: 14px;
+  color: #2b3f6d;
+  padding: 10px 20px;
+  border-radius: 8px;
+
+
+  font-family: Geist;
+}
+
+
+.navHeader .mobileMenu .mobileMenuLinks a:hover {
+  background: rgba(43, 63, 109, 0.08);
+}
+
+.navHeader .mobileMenu .mobileMenuActions {
+  margin-top: auto;
+  display: flex;
+  gap: 12px;
+}
+
+.navHeader .mobileMenu .mobileMenuActions .mobileLogin {
+  flex: 1;
+  text-align: center;
+  color: #2b3f6d;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  
+  
+  font-family: Geist;
+}
+
+.navHeader .mobileMenu .mobileMenuActions .mobileBtn {
+  flex: 1;
+  text-align: center;
+  background: #2b3f6d;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+
+
+  font-family: Geist;
+}
+
+@media (max-width: 850px) {
+  .navHeader .nav .navLinks {
+    display: none;
+  }
+
+  .navHeader .nav .navActions .navLogin,
+  .navHeader .nav .navActions .navBtn {
+    display: none;
+  }
+
+  .navHeader .nav .navActions .navMenuIcon {
+    display: flex;
+  }
+}

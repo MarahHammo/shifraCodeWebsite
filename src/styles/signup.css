@@ -1,0 +1,246 @@
+.signupPage {
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.signupPage .signupContainer {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.signupPage .signupContainer .signupBox {
+  width: 50%;
+  text-align: center;
+}
+
+.signupPage .signupContainer .signupBox .signupTitle {
+  margin: 0 0 10px;
+  font-size: 27px;
+  font-weight: 600;
+  color: #2B3F6D;
+  font-family: Geist;
+}
+
+.signupPage .signupContainer .signupBox .signupSubtitle {
+  margin-bottom: 28px;
+  font-size: 15px;
+  color: #2B3F6D;
+  font-family: Geist;
+  font-weight: 200;
+}
+
+.signupPage .signupContainer .signupBox .signupForm {
+  text-align: left;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .nameRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .nameRow .formField {
+  width: 50%;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .formField {
+  margin-bottom: 18px;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .formLabel {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2B3F6D;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .inputWrapper {
+  position: relative;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .formInput {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1px solid #D9D9D9;
+  font-size: 12.5px;
+  color: #2B3F6D;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .formInput::placeholder {
+  color: #a3b1c6;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .formInput:focus {
+  outline: none;
+  border-color: #bcd7ff;
+  box-shadow: 0 0 0 3px rgba(188, 215, 255, 0.35);
+}
+
+.signupPage .signupContainer .signupBox .signupForm .termsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 18px;
+  font-size: 12.5px;
+  font-weight: 200;
+  font-family: Geist;
+  color: #2B3F6D;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .termsCheckbox {
+  width: 14px;
+  height: 14px;
+  accent-color: #2B3F6D;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .signupButton {
+  width: 100%;
+  height: 44px;
+  border-radius: 5px;
+  border: none;
+  background: #2B3F6D;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .signupButton:hover {
+  background: #243a73;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+  font-size: 12.5px;
+  font-weight: 200;
+  color: #2B3F6D;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .divider::before,
+.signupPage .signupContainer .signupBox .signupForm .divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e6eefc;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .socialButtons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .socialButton {
+  width: 50%;
+  height: 42px;
+  border-radius: 6px;
+  border: 1px solid #D9D9D9;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .socialButton:hover {
+  background: #f6f9ff;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .googleIcon {
+  color: #FF0B0B;
+  font-size: 13px;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .facebookIcon {
+  color: #0B13FF;
+  font-size: 13px;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .bottomText {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 12px;
+  color: #2B3F6D;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .signinLink {
+  color: #2B3F6D;
+  font-weight: bolder;
+}
+
+.signupPage .signupContainer .signupBox .signupForm .signinLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+  .signupPage {
+    padding: 60px 0;
+  }
+
+  .signupPage .signupContainer {
+    width: min(720px, 92%);
+  }
+
+  .signupPage .signupContainer .signupBox {
+    width: min(520px, 100%);
+  }
+}
+
+@media (max-width: 600px) {
+  .signupPage {
+    padding: 45px 0;
+  }
+
+  .signupPage .signupContainer {
+    width: 92%;
+  }
+
+  .signupPage .signupContainer .signupBox .signupTitle {
+    font-size: 22px;
+  }
+
+  .signupPage .signupContainer .signupBox .signupSubtitle {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .signupPage .signupContainer .signupBox .signupForm .nameRow {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .signupPage .signupContainer .signupBox .signupForm .nameRow .formField {
+    width: 100%;
+  }
+
+  .signupPage .signupContainer .signupBox .signupForm .socialButtons {
+    flex-direction: column;
+  }
+
+  .signupPage .signupContainer .signupBox .signupForm .socialButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .signupPage .signupContainer .signupBox .signupForm .signupButton {
+    height: 42px;
+    font-size: 13px;
+  }
+
+  .signupPage .signupContainer .signupBox .signupForm .formInput {
+    height: 40px;
+    font-size: 12px;
+  }
+}

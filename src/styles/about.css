@@ -1,0 +1,148 @@
+.aboutPage {
+  padding: 70px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutPage .aboutContainer {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutPage .aboutContainer .aboutCard {
+  background: #D2E8F740;
+  border: 1px solid #B5D8FB;
+  border-radius: 2px;
+  padding: 50px;
+}
+
+.aboutPage .aboutContainer .aboutCard .aboutTitle {
+  margin: 14px;
+  color: #2B3F6D;
+  font-size: 32px;
+  font-weight: 600;
+  font-family: Geist;
+}
+
+.aboutPage .aboutContainer .aboutCard .aboutText {
+  margin: 14px;
+  color: #2B3F6D73;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 600;
+  font-family: Geist;
+  width: 100%;
+  max-width: 761px;
+}
+
+.aboutPage .aboutContainer .aboutCard .aboutStats {
+  margin-top: 36px;
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+
+.aboutPage .aboutContainer .aboutCard .aboutStats .statBox {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  border: 1px solid #B5D8FB;
+  border-radius: 2px;
+  padding: 18px 16px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.aboutPage .aboutContainer .aboutCard .aboutStats .statBox .statValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2B3F6D;
+  font-family: Geist;
+}
+
+.aboutPage .aboutContainer .aboutCard .aboutStats .statBox .statLabel {
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 300;
+  color: #2B3F6D;
+  font-family: Geist;
+}
+@media (max-width: 992px) {
+  .aboutPage {
+    padding: 60px 0;
+  }
+
+  .aboutPage .aboutContainer {
+    width: 92%;
+  }
+
+  .aboutPage .aboutContainer .aboutCard {
+    padding: 34px 26px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutTitle {
+    font-size: 26px;
+    margin: 10px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutText {
+    font-size: 16px;
+    line-height: 26px;
+    margin: 10px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutStats {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .aboutPage {
+    padding: 45px 0;
+  }
+
+  .aboutPage .aboutContainer {
+    width: 92%;
+  }
+
+  .aboutPage .aboutContainer .aboutCard {
+    padding: 22px 16px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutTitle {
+    font-size: 20px;
+    margin: 8px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutText {
+    font-size: 14px;
+    line-height: 22px;
+    margin: 8px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutStats {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutStats .statBox {
+    max-width: 320px;
+    padding: 16px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutStats .statBox .statValue {
+    font-size: 20px;
+  }
+
+  .aboutPage .aboutContainer .aboutCard .aboutStats .statBox .statLabel {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .aboutPage .aboutContainer .aboutCard .aboutStats .statBox {
+    max-width: 100%;
+  }
+}

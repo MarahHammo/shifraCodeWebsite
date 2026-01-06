@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.footer {
+  width: 100%;
+  background: #d2e8f740;
+  padding: 40px 0 26px 0;
+}
+
+.footer .container .footerTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 70px;
+}
+
+.footer .container .footerTop .footerCol {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer .container .footerTop .footerCol:first-child {
+  max-width: 420px;
+}
+
+.footer .container .footerTop .footerCol .footerLogo {
+  color: #2b3f6d;
+  font-size: 28px;
+  font-weight: 400;
+  font-family: Pacifico;
+}
+
+.footer .container .footerTop .footerCol .footerText {
+  color: rgba(43, 63, 109, 1);
+  font-size: 16px;
+  font-weight: 200;
+  font-family: Geist;
+  max-width: 360px;
+  line-height: 23px;
+}
+
+.footer .container .footerTop .footerCol .footerTitle {
+  color: #2b3f6d;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: Geist;
+  line-height: 23px;
+}
+
+.footer .container .footerTop .footerCol .footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer .container .footerTop .footerCol .footerLinks a {
+  color: #2b3f6d;
+  font-size: 16px;
+  font-weight: 200;
+  line-height: 23px;
+  font-family: Geist;
+}
+
+.footer .container .footerTop .footerCol .footerSocial {
+  display: flex;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.footer .container .footerTop .footerCol .footerSocial .socialIcon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2b3f6d;
+  font-size: 14px;
+}
+
+.footer .container .footerDivider {
+  width: 100%;
+  height: 1px;
+  background: #f3f4f603;
+  margin: 34px 0 16px 0;
+  box-shadow: 0px 4px 3px 0px #0000001a inset;
+  border-width: 1px;
+}
+
+.footer .container .footerBottom {
+  text-align: center;
+  color: #2b3f6d;
+  font-size: 15px;
+  font-weight: 200;
+  font-family: Geist;
+  line-height: 23px;
+}
+
+@media (max-width: 950px) {
+  .footer .container .footerTop {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer .container .footerTop .footerCol:first-child {
+    max-width: 100%;
+  }
+
+  .footer .container .footerTop .footerCol .footerText {
+    max-width: 100%;
+  }
+}
